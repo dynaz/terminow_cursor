@@ -1,0 +1,16 @@
+{
+  "name": "terminow",
+  "owner": {
+    "name": "TermiNow"
+  },
+  "metadata": {
+    "description": "TermiNow integrations for Cursor"
+  },
+  "plugins": [
+    {
+      "name": "terminow-mcp",
+      "source": "./plugins/terminow-mcp",
+      "description": "Connect Cursor to explicitly shared TermiNow sessions through the existing OAuth MCP relay."
+    }
+  ]
+}

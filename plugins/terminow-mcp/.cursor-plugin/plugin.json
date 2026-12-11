@@ -1,0 +1,19 @@
+{
+  "name": "terminow-mcp",
+  "displayName": "TermiNow MCP",
+  "version": "1.0.0",
+  "description": "Connect Cursor to explicitly shared TermiNow sessions through the existing OAuth MCP relay.",
+  "author": {
+    "name": "TermiNow"
+  },
+  "homepage": "https://terminow.online",
+  "repository": "https://github.com/dynaz/terminow_cursor",
+  "keywords": [
+    "mcp",
+    "ssh",
+    "terminal",
+    "remote"
+  ],
+  "category": "integrations",
+  "mcpServers": "./mcp.json"
+}
