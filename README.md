@@ -1,4 +1,4 @@
-# TermiNow and Andaman MCP for Cursor
+# TermiNow MCP for Cursor
 
 Connect Cursor to explicitly shared TermiNow sessions using the existing remote MCP relay. This is a configuration-only marketplace; no local process, new server, binary or credentials are required.
 
@@ -34,27 +34,7 @@ Use only one installation route to avoid duplicate connections. In clients offer
 
 ## Andaman MCP
 
-The same marketplace also ships **Andaman MCP** (`plugins/andaman-mcp`) for the ANDAMAN YouTube Publisher remote MCP server.
-
-1. Cursor > Customize > Plugins > Add > From GitHub Repository (or Import Marketplace): `https://github.com/dynaz/terminow_cursor`.
-2. Select **Andaman MCP** and install/enable it.
-3. Connect the server; a browser window opens for Cloudflare Access sign-in. Use the account on the server's allow-list.
-4. Ask Cursor to call `get_channel` only and confirm the channel before any render or upload.
-
-Manual `mcp.json` equivalent:
-
-```json
-{
-  "mcpServers": {
-    "andaman": {
-      "type": "http",
-      "url": "https://mcp.andamansystem.com/mcp"
-    }
-  }
-}
-```
-
-Uploads stay private-only and every draft still needs operator approval through the `andaman-yt approve` CLI; the plugin adds no approval path. Server source: [dynaz/andaman-youtube-mcp](https://github.com/dynaz/andaman-youtube-mcp) (`src/andaman_mcp/remote.py`).
+Andaman MCP moved to its own marketplace: [dynaz/andaman_cursor](https://github.com/dynaz/andaman_cursor). If you installed it from this marketplace, uninstall it here and import that one instead.
 
 ## Compatibility and validation
 
